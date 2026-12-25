@@ -1,6 +1,6 @@
 import random
-dice = random.randint(1, 100)
-n = 0
+dice = random.randint(1, 100) # рандомізатор
+n = 0                         # кількість спроб
 your_num = -1
 #print(dice)
 while dice != your_num:
